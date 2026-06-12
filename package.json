@@ -1,0 +1,16 @@
+{
+  "name": "ts-api-client",
+  "version": "1.0.0",
+  "description": "Type-Safe API Client Generator — ПР №7",
+  "scripts": {
+    "build": "tsc",
+    "demo": "ts-node src/demo.ts",
+    "type-check": "tsc --noEmit",
+    "type-tests": "tsc --noEmit --project tsconfig.type-tests.json"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.21",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.8.3"
+  }
+}
